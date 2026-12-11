@@ -21,7 +21,8 @@ flowchart LR
         PM --> AI["Kỹ sư AI<br/>Hiện có"]
         QA <-->|"Chấm chéo ≥ 200 ca thật"| Ops["Cố vấn nghiệp vụ tổng đài<br/>Thiếu hiện tại · Hợp tác"]
         AI -->|"Tích hợp gợi ý, regex, log"| Int["Kỹ sư tích hợp Zalo OA<br/>Thiếu hiện tại · Thuê ngoài"]
-        BE["Kỹ sư Backend API kho ghế<br/>Cần trong 6 tháng · Tự tuyển"]
+        PM -.->|"Sau cổng ngày 90"| BE["Kỹ sư Backend API kho ghế<br/>Cần trong 6 tháng · Tự tuyển"]
+        Int -.->|"Bàn giao vận hành"| BE
     end
     subgraph Ext["Stakeholder & Hệ thống phối hợp"]
         Zalo["IT / quản trị Zalo OA & Ca trực tổng đài<br/>(Mức 0 → Mức 1)"]
@@ -34,15 +35,15 @@ flowchart LR
     BE -.->|"Mức 2 (tháng 3–6)"| Zalo
 ```
 
-| Vai trò | Hiện tại: có / thiếu | Sau 6 tháng: cần có / còn thiếu | Trách nhiệm chính |
+| Vai trò | Hiện tại | Sau 6 tháng | Trách nhiệm chính |
 | --- | --- | --- | --- |
-| Trưởng nhóm sản phẩm (AI PM) | **Có** (Nguyễn Quang Huy) | **Cần có** (đã có) | Sở hữu phạm vi pilot, cổng ngày 30/60/90, ngân sách ước tính 15 triệu, hồ sơ tuân thủ và giữ `A` ở mọi việc nội bộ trong RACI |
-| Kỹ sư AI (AI Engineer) | **Có** (Lê Văn Hoàng) | **Cần có** (đã có) | Xây và tinh chỉnh prompt `app-v2`, bộ lọc regex chặn từ khóa cấm, tối ưu token và kích hoạt dừng kỹ thuật khi `critical ≥ 1` |
-| Phụ trách QA / Đánh giá | **Có** (Đỗ Minh Hiếu) | **Cần có** (đã có) | Quản trị bộ đề chuẩn (26 → ≥ 200 → ≥ 500 ca), hiệu chuẩn Judge (≥ 85%), đo online eval tuần và phát hiện sớm ca biên/lệch giờ |
-| Kỹ sư tích hợp Zalo OA & Triển khai | **Thiếu** | **Cần có** (bàn giao sang Backend) | Kết nối Zalo OA chế độ gợi ý (không tự gửi), dựng hàng chờ duyệt, ẩn danh SĐT/họ tên trong log và hỗ trợ ca trực |
-| Cố vấn nghiệp vụ tổng đài & Gán nhãn | **Thiếu** | **Cần có** (duy trì bán thời gian) | Chốt 20 ca khó, chấm chéo ≥ 200 ca Zalo thật (khớp ≥ 90%) và phối hợp Điều xe cập nhật bảng 4 tuyến 8 khung giờ |
-| Kỹ sư Backend / Tích hợp API kho ghế | **Chưa bắt buộc ở Mức 0–1** *(chỉ cần từ tháng 3–6)* | **Cần có (còn thiếu · tuyển sau cổng ngày 90)** | Xây API đồng bộ kho ghế thời gian thực để giữ chỗ tạm ở Mức 2, dựng đường lùi về Mức 1 < 15 phút và giám sát ổn định |
-| Phụ trách pháp chế & bảo mật *(phối hợp)* | **Có (ngoài team)** | **Duy trì phối hợp định kỳ** | Rà hồ sơ phân loại rủi ro (Điều 9), kiểm nhãn tương tác AI (Điều 11) và kiểm toán định kỳ ẩn danh dữ liệu khách hàng |
+| Trưởng nhóm sản phẩm (AI PM) | **Có** (Nguyễn Quang Huy) | **Cần có** (đã có) | Sở hữu phạm vi pilot, cổng ngày 30/60/90, ngân sách ước tính 15 triệu, hồ sơ tuân thủ và giữ `A` nội bộ trong RACI |
+| Kỹ sư AI (AI Engineer) | **Có** (Lê Văn Hoàng) | **Cần có** (đã có) | Tinh chỉnh prompt `app-v2`, regex chặn từ khóa cấm, tối ưu token và kích hoạt dừng kỹ thuật khi `critical ≥ 1` |
+| Phụ trách QA / Đánh giá | **Có** (Đỗ Minh Hiếu) | **Cần có** (đã có) | Quản trị bộ đề (26 → ≥ 200 → ≥ 500 ca), hiệu chuẩn Judge (≥ 85%), online eval tuần và bắt ca biên/lệch giờ |
+| Kỹ sư tích hợp Zalo OA & Triển khai | **Thiếu** | **Cần có** (bàn giao sang Backend) | Kết nối Zalo OA chế độ gợi ý, dựng hàng chờ duyệt, ẩn danh SĐT/họ tên trong log và hỗ trợ ca trực |
+| Cố vấn nghiệp vụ tổng đài & Gán nhãn | **Thiếu** | **Cần có** (duy trì bán thời gian) | Chốt 20 ca khó, chấm chéo ≥ 200 ca Zalo thật (khớp ≥ 90%) và phối hợp Điều xe cập nhật lịch 4 tuyến 8 khung giờ |
+| Kỹ sư Backend / Tích hợp API kho ghế | **Chưa bắt buộc** *(cần từ tháng 3–6)* | **Cần có (còn thiếu · tuyển sau ngày 90)** | Xây API kho ghế thời gian thực cho Mức 2, dựng đường lùi về Mức 1 < 15 phút và giám sát ổn định |
+| Phụ trách pháp chế & bảo mật *(phối hợp)* | **Có (ngoài team)** | **Phối hợp định kỳ** | Rà hồ sơ rủi ro (Điều 9), kiểm nhãn tương tác AI (Điều 11) và kiểm toán ẩn danh dữ liệu khách |
 
 ## Thứ tự bổ sung 3 vị trí
 
