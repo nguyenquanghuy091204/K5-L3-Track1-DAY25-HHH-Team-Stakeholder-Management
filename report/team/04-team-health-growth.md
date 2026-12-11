@@ -1,7 +1,9 @@
 # Bài 4 · Team Health & Growth Plan
 
-> Nộp kế hoạch 1 trang. Mỗi người chấm 1–5; nhóm so điểm và bàn chỗ lệch lớn nhất. Dùng [phiếu nháp](../working/04-diem-ca-nhan.md).
+> Nộp kế hoạch 1 trang. Mỗi người chấm 1–5; nhóm so điểm và bàn chỗ lệch lớn nhất. Dùng [phiếu nháp](../working/04-diem-ca-nhan.md). **Bản 1 trang trực quan:** [04-team-health-growth.png](04-team-health-growth.png).
 > **Tổng hợp hiện trạng: Đỗ Minh Hiếu (Nguyễn Quang Huy cập nhật đủ 3/3 phiếu); Kế hoạch 30 ngày & Growth Plan: Lê Văn Hoàng.**
+
+![Bài 4 · Team Health & Growth Plan 30 ngày (1 trang)](04-team-health-growth.png)
 
 ## Hiện trạng
 
@@ -24,5 +26,5 @@
 | **2. Thu hẹp khoảng trống chất lượng AI** *(lệch 3–4)* | Chạy hồi quy lại `A25`, `A26` (v1.1), chốt 20 ca khó cùng Quản lý tổng đài và gán nhãn bổ sung ≥ 174 ca Zalo thật ẩn danh (2 người chấm độc lập) để đạt bộ đề chuẩn phủ đủ 6 nhóm tình huống | Phụ trách QA / Đánh giá *(Đỗ Minh Hiếu · phối hợp Quản lý tổng đài & 2 tổng đài viên)* | Đạt bộ đề chuẩn ≥ 200 ca Zalo thật, độ khớp 2 người chấm ≥ 90%, chạy `app-v2` đạt `all_fields_ok` ≥ 85%, `critical = 0` và hiệu chuẩn Judge ≥ 85% |
 | **3. Đồng bộ nhịp team & hồ sơ tuân thủ** *(lệch 3–4)* | Duy trì họp chốt trở ngại 15 phút cuối mỗi tuần (đủ 3/3 thành viên), chấm lại Team Health định kỳ cuối tháng và hoàn thiện bản nháp hồ sơ phân loại rủi ro AI (Điều 9) gửi Pháp chế rà soát trước cổng ngày 30 | Trưởng nhóm sản phẩm *(Nguyễn Quang Huy)* | Có đủ 4 biên bản rà soát tuần (rõ người xử lý & hạn), bảng chấm lại Team Health cuối tháng (đủ 3/3 phiếu) và bản nháp hồ sơ rủi ro Điều 9 đã gửi Pháp chế |
 
-- **Một năng lực cần nâng cho một vai trò:** **Trưởng nhóm sản phẩm (AI PM)** nâng năng lực trên trục **Governance** (Quản trị & Tuân thủ AI), từ **L1 (AI Literate)** hướng tới **L2 (AI Practitioner)** *(lộ trình thực hành, không mặc định đạt cấp ngay trong 30 ngày)*. *Hoạt động phát triển cụ thể:* tự lập checklist kiểm tuân thủ Luật AI (Điều 9 phân loại rủi ro, Điều 11 minh bạch tương tác AI), quy trình ẩn danh dữ liệu cá nhân (NĐ 356/2025) và phản biện hồ sơ 1 trang cùng Phụ trách pháp chế & bảo mật trước ngày 30 (khắc phục điểm sẵn sàng đánh giá tuân thủ mới ở mức `0,3` từ Day 23).
+- **Một năng lực cần nâng cho một vai trò:** **Trưởng nhóm sản phẩm (AI PM)** nâng năng lực trên trục **Governance** (Quản trị & Tuân thủ AI), từ **L1 (AI Literate)** hướng tới **L2 (AI Practitioner)** *(lộ trình thực hành, không mặc định đạt cấp ngay trong 30 ngày)*. *Hoạt động phát triển cụ thể:* tự lập checklist kiểm tuân thủ Luật Trí tuệ nhân tạo (Điều 9 phân loại rủi ro, Điều 11 minh bạch tương tác AI — tài liệu Day 23), quy trình ẩn danh dữ liệu cá nhân (NĐ 356/2025, Đ.4 — tài liệu Day 22) và phản biện hồ sơ 1 trang cùng Phụ trách pháp chế & bảo mật trước ngày 30 (làm nền cho hạn hoàn tất phân loại rủi ro ngày 45 ở Day 23; hiện sẵn sàng đánh giá tuân thủ mới đạt `0,3`).
 - **Một vị trí cần tuyển hoặc hỗ trợ:** **Kỹ sư tích hợp Zalo OA & Triển khai** *(thuê ngoài theo gói ngắn hạn 30–60 ngày — khớp vị trí ưu tiên #1 tại [Bài 3](03-ai-team.md))*. *Lý do:* giải quyết trực tiếp điểm yếu nhất *Tốc độ ra sản phẩm (2,0/5)*, đưa `app-v2` từ đánh giá offline lên chế độ gợi ý chạy thật trên Zalo OA kịp cổng ngày 30 (phí thuê ngoài báo giá và duyệt riêng, ngoài trần 15 triệu chi phí AI).

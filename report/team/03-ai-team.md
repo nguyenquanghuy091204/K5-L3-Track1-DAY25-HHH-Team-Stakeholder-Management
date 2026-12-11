@@ -1,7 +1,9 @@
 # Bài 3 · Thiết kế AI team
 
-> Nộp 1 trang hoặc 1 slide gồm sơ đồ team và bảng thứ tự tuyển.
+> Nộp 1 trang hoặc 1 slide gồm sơ đồ team và bảng thứ tự tuyển. **Bản 1 slide trực quan:** [03-ai-team.png](03-ai-team.png).
 > **Phụ trách chính: Lê Văn Hoàng** (CP3). Dự án: **AI Trợ lý đặt vé Zalo – Nhà xe Đồng Hành**.
+
+![Bài 3 · Thiết kế AI Team và thứ tự bổ sung 3 vị trí (1 slide)](03-ai-team.png)
 
 - **Giai đoạn dự án:** Đã đánh giá offline `app-v2` (`24/24` ca, `critical = 0`, `ngay-21/5-decision.md`); chuẩn bị **pilot Mức 0 → Mức 1 (0–3 tháng)** trên 1 ca trực (~1.500 lượt/tháng) và hướng tới **Mức 2 nối API kho ghế (3–6 tháng)** để đạt biên ≥ 60% (ước tính 76% theo Day 23, cần xác minh qua pilot).
 - **Kiến trúc:** **Tập trung** — **lý do:**
@@ -10,7 +12,7 @@
   - *Hạn chế nhóm cần quản lý:* Team tập trung dễ tách rời thực tế ca trực tổng đài và chậm đồng bộ khi lịch chạy đổi theo mùa hoặc kết nối kho ghế ở Mức 2; nhóm kiểm soát bằng họp đối chiếu hằng tuần với Quản lý tổng đài/Điều xe và bổ sung vai trò triển khai tại ca trực ngay tháng 1.
 - **Loại team theo Team Topologies:** **Stream-aligned team** — **vì sao phù hợp:** Nhà xe mới triển khai một sản phẩm AI duy nhất phục vụ thẳng luồng đặt vé Zalo, nên cần một đội xuyên suốt đầu–cuối từ xây prompt/eval đến vận hành cùng tổng đài thay vì tách nhóm Platform hay Enabling. **Mục tiêu team sở hữu:**
   - *Đầu ra:* Lên Mức 1 ở cổng ngày 60 và giữ Mức 1 ổn định đến cổng ngày 90 (mục tiêu cần đo trong pilot: giảm ≥ 40% thời gian xử lý, phản hồi ≤ 2 phút, AI tự trả lời ≥ 30% tin, tổng đài sửa < 15%, `critical = 0` trên ≥ 500 hội thoại) và sẵn sàng lên Mức 2 (biên ước tính 76%, 586 đ/lượt theo Day 23, xác minh lại bằng số liệu thật).
-  - *Phạm vi trách nhiệm:* Trọn vòng đời sản phẩm gồm bộ đề chuẩn & đánh giá (offline/online), tích hợp Zalo OA & API kho ghế, tuân thủ Luật AI (Điều 9, 11) & ẩn danh log, giám sát dashboard tuần và quyền kích hoạt tạm dừng hệ thống khi `critical ≥ 1`.
+  - *Phạm vi trách nhiệm:* Trọn vòng đời sản phẩm gồm bộ đề chuẩn & đánh giá (offline/online), tích hợp Zalo OA & API kho ghế, tuân thủ Luật Trí tuệ nhân tạo (Điều 9, 11 — tài liệu Day 23) & ẩn danh log (NĐ 356/2025 — tài liệu Day 22), giám sát dashboard tuần và quyền kích hoạt tạm dừng hệ thống khi `critical ≥ 1`.
 
 ## Sơ đồ và vai trò
 
@@ -49,6 +51,6 @@ flowchart LR
 
 | Thứ tự | Vị trí (thời điểm) | Tự tuyển / thuê ngoài / hợp tác | Vì sao cần lúc này |
 | ---: | --- | --- | --- |
-| 1 | **Kỹ sư tích hợp Zalo OA & Triển khai** *(hiện tại · tháng 1–2)* | **Thuê ngoài** *(theo gói ngắn hạn)* | Nút cổ chai số 1 hiện tại (*Tốc độ ra sản phẩm* 2/5) là `app-v2` mới chạy offline, chưa kết nối vào Zalo OA của tổng đài. Thuê ngoài theo gói giúp đưa Mức 0 lên ca trực trong 30 ngày. *Giả định cần xác minh:* trần 15 triệu chủ yếu dành cho chi phí AI (~2.170 đ/lượt × ~1.500 lượt/tháng ≈ 3,3 triệu/tháng ở Mức 0, Day 23), nên phí thuê ngoài cần báo giá và xin duyệt riêng trước tuần 1. |
+| 1 | **Kỹ sư tích hợp Zalo OA & Triển khai** *(hiện tại · tháng 1–2)* | **Thuê ngoài** *(theo gói ngắn hạn)* | Nút cổ chai số 1 hiện tại (*Tốc độ ra sản phẩm* 2/5) là `app-v2` mới chạy offline, chưa kết nối vào Zalo OA của tổng đài. Thuê ngoài theo gói giúp đưa Mức 0 lên ca trực trong 30 ngày. *Giả định cần xác minh:* trần 15 triệu ở Day 23 chỉ phủ chi phí vận hành AI & dựng bộ đề/tuân thủ (~9,8 triệu vận hành Mức 0 + ~5,2 triệu bộ đề & tuân thủ), chưa gồm nhân sự thuê ngoài nên cần báo giá và xin duyệt riêng trước tuần 1. |
 | 2 | **Cố vấn nghiệp vụ tổng đài & Gán nhãn** *(hiện tại · tháng 1–2)* | **Hợp tác** *(nội bộ nhà xe · 2 tổng đài viên, ~4 giờ/tuần)* | Để lên Mức 1 ở ngày 60, bộ đề phải tăng từ 26 lên ≥ 200 ca Zalo thật (2 người chấm khớp ≥ 90%) và lịch chuẩn phải được cập nhật. Hợp tác với tổng đài/điều xe giúp dữ liệu sát tin nhắn thật, giảm phản kháng khi dùng thử và không tốn chi phí tuyển mới. |
 | 3 | **Kỹ sư Backend / Tích hợp API kho ghế** *(trong 6 tháng · sau cổng ngày 90)* | **Tự tuyển** *(khi được duyệt Mức 2)* | Theo ước tính Day 23 (cần xác minh), Mức 0–1 chỉ đạt biên 10%–58%; phải lên Mức 2 nối API kho ghế thời gian thực (đường lùi < 15 phút) mới đạt biên 76% (586 đ/lượt). Xếp thứ 3 để không gánh lương cố định trước cổng ngày 90; tự tuyển để làm chủ hạ tầng kho ghế lâu dài. |
