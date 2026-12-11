@@ -5,16 +5,16 @@
 
 ## Hiện trạng
 
-Trung bình tính trên các phiếu đã nộp. Hiện có **2/3 phiếu** (Nguyễn Quang Huy · Đỗ Minh Hiếu); phiếu của Lê Văn Hoàng còn thiếu nên các số dưới đây **chưa chốt**.
+Trung bình tính trên các phiếu **đã có điểm**. Hiện mới có **1/3 phiếu có điểm** (Đỗ Minh Hiếu); phiếu của Nguyễn Quang Huy mới có ghi chú, chưa chấm số, và phiếu của Lê Văn Hoàng chưa nộp. Vì vậy trung bình = điểm của một người và **khoảng thấp–cao chưa chốt**.
 
 | Khía cạnh | Điểm trung bình | Thấp – cao | Ghi chú / bằng chứng |
 | --- | --- | --- | --- |
-| Chất lượng AI | 3,0 *(tạm tính, 1 phiếu)* | 3–3 | `app-v2` đạt 24/24 ca, C2 = 2,00, `critical = 0` trên 24 ca (Day 21). Nhưng bộ đề mới 26 ca so với ≥ 200 ca Zalo thật cần có; Judge cho 2 ở cả 24 ca nên chưa chấm tay lại; lỗi A21 (khách hỏi lịch nhưng reply chỉ hẹn "nhân viên sẽ liên hệ") là rò rỉ rubric đã ghi trong `ngay-21/5-decision.md`. |
-| Tiến độ | 4,0 *(tạm tính, 1 phiếu)* | 4–4 | Đúng mốc các buổi: Day 21 chốt quyết định Ship, Day 23 ra lộ trình 3 tầng, Day 25 tạo 3 issue chia việc và xong CP2. |
-| Tinh thần team | 4,0 *(tạm tính, 1 phiếu)* | 4–4 | Cả nhóm cùng đối chiếu số với `ngay-21/5-decision.md` và `ngay-23/2-muc-tu-dong.md`; vẫn còn chỗ chưa nêu (xem chỗ lệch). |
-| Tốc độ ra sản phẩm | 2,0 *(tạm tính, 1 phiếu)* | 2–2 | Chưa có gì chạy trên **Zalo OA thật**, chưa có pilot thật, người dùng chưa chạm tới trợ lý. Từ lúc sửa prompt (`app-v2`) đến lúc khách thật dùng được vẫn còn nhiều bước. |
+| Chất lượng AI | 3,0 *(1 phiếu, chưa chốt)* | 3–3 | `app-v2` đạt 24/24 ca, C2 = 2,00, `critical = 0` trên 24 ca (Day 21). Nhưng bộ đề mới 26 ca so với ≥ 200 ca Zalo thật cần có; Judge cho 2 ở cả 24 ca nên chưa chấm tay lại; lỗi A21 (khách hỏi lịch nhưng reply chỉ hẹn "nhân viên sẽ liên hệ") là rò rỉ rubric đã ghi trong `ngay-21/5-decision.md`. |
+| Tiến độ | 4,0 *(1 phiếu, chưa chốt)* | 4–4 | Đúng mốc các buổi: Day 21 chốt quyết định Ship, Day 23 ra lộ trình 3 tầng, Day 25 tạo 3 issue chia việc và xong CP2. |
+| Tinh thần team | 4,0 *(1 phiếu, chưa chốt)* | 4–4 | Cả nhóm cùng đối chiếu số với `ngay-21/5-decision.md` và `ngay-23/2-muc-tu-dong.md`; vẫn còn chỗ chưa nêu (xem chỗ lệch). |
+| Tốc độ ra sản phẩm | 2,0 *(1 phiếu, chưa chốt)* | 2–2 | Chưa có gì chạy trên **Zalo OA thật**, chưa có pilot thật, người dùng chưa chạm tới trợ lý. Từ lúc sửa prompt (`app-v2`) đến lúc khách thật dùng được vẫn còn nhiều bước. |
 
-**Chỗ điểm lệch nhiều nhất và điều nhóm rút ra:** hiện **chưa đủ phiếu để so lệch** — mới có điểm của Nguyễn Quang Huy (chưa chấm 4 khía cạnh) và Đỗ Minh Hiếu, nên khoảng thấp–cao chưa thể hiện gì. Dự kiến khi đủ 3 phiếu, chỗ lệch sẽ nằm ở **tinh thần team** và **chất lượng AI**, vì hai khía cạnh này phụ thuộc góc nhìn (người viết eval thấy 24/24 là tốt, người theo dõi ca trực thấy còn hở). Nhóm cần **chốt phiếu 3** rồi bàn câu hỏi: "ai thấy yếu và vì sao" trước khi chọn việc cải thiện.
+**Chỗ điểm lệch nhiều nhất và điều nhóm rút ra:** hiện **chưa so được lệch** vì chỉ có một phiếu có điểm — khoảng thấp–cao bằng nhau ở cả bốn khía cạnh. Dự kiến khi đủ 3 phiếu, chỗ lệch lớn nhất sẽ rơi vào **tinh thần team** và **chất lượng AI**, vì hai khía cạnh này phụ thuộc góc nhìn: người viết eval thấy 24/24 ca là đã tốt, người đứng ca trực thấy còn hở ở ca khách hỏi lịch thật. Việc cần làm ngay là thu đủ phiếu 3 rồi bàn câu hỏi "ai thấy yếu và vì sao" trước khi chọn việc cải thiện.
 
 ## Kế hoạch 30 ngày
 
