@@ -3,7 +3,6 @@
 - Tên nhóm: HHH
 - Trưởng nhóm và tài khoản GitHub: Nguyễn Quang Huy (@nguyenquanghuy091204)
 - Tên dự án, mô tả ngắn và giai đoạn hiện tại: AI Trợ lý đặt vé Zalo – Nhà xe Đồng Hành — trợ lý AI phân loại ý định, trích xuất 8 trường đặt vé và soạn nháp câu trả lời cho nhân viên tổng đài duyệt (không tự đặt vé). Giai đoạn hiện tại: đã qua đánh giá offline app-v2, chuẩn bị chạy pilot có kiểm soát Mức 0 → Mức 1.
-Link repo chung của nhóm:
 - Link repo chung của nhóm: https://github.com/nguyenquanghuy091204/K5-L3-Track1-DAY25-HHH-Team-Stakeholder-Management
 
 ## Thành viên
