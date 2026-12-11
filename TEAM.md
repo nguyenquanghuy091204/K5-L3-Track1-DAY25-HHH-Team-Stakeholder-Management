@@ -31,6 +31,20 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 - Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
 - Điều đã học hoặc cách áp dụng vào dự án [điền]
 
+### DoMinhHieu-2A202603402
+
+- Công việc đã làm và phần bài phụ trách:
+  - **CP1 · Bài 1 (`report/team/01-stakeholder.md`) — phụ trách chính:** xếp 8 stakeholder của dự án Nhà xe Đồng Hành vào ma trận ảnh hưởng × quan tâm (đủ 4 ô), ghi thái độ và được/mất cho từng người, chọn 2 Champion (Giám đốc vận hành · Quản lý tổng đài) và 2 người thận trọng (Nhân viên tổng đài trực ca · Bộ phận điều xe), ghi rõ **chưa xác định Blocker** vì chưa có ai phản đối công khai. Bảng chiến lược có mối lo, hành động cụ thể và mốc thời gian cho 7 người.
+  - **CP4 · tổng hợp hiện trạng Team Health (`report/team/04-team-health-growth.md`):** thu điểm 4 khía cạnh của từng thành viên từ phiếu `report/working/04-diem-ca-nhan.md`, tính trung bình và khoảng thấp–cao, chỉ ra chỗ lệch lớn nhất.
+  - **Phần cá nhân CP2:** pitch 3 câu cho **Bộ phận điều xe** (stakeholder khác stakeholder chính Giám đốc vận hành), xoay quanh việc lịch chạy sai dẫn tới khách ra bến không có xe.
+  - **Phần cá nhân CP4:** tự chấm 3 · 4 · 4 · 2 kèm dẫn chứng, nêu ý kiến riêng về chỗ yếu nhất (tốc độ ra sản phẩm: chưa có gì chạy trên Zalo OA thật).
+  - **Soát chéo RACI** ở `02-pitch-raci.md`: kiểm lại mỗi dòng đúng một A và ít nhất một R, AI không là A, A của "xin quyết định dùng chính thức" là Giám đốc vận hành và đã ghi "(cần xác nhận)".
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `report/team/01-stakeholder.md` · `report/team/04-team-health-growth.md` (phần hiện trạng) · `report/working/02-pitch-ca-nhan.md` (dòng Đỗ Minh Hiếu) · `report/working/04-diem-ca-nhan.md` (dòng Đỗ Minh Hiếu) · mục này trong `TEAM.md`.
+- Điều đã học hoặc cách áp dụng vào dự án:
+  - Xếp ma trận theo **quyền và mức quan tâm**, không theo chức danh: Giám đốc vận hành tuy là người duyệt cuối nhưng vì đang mong đợi cụ thể (điều kiện dừng, trần 15 triệu) nên thuộc ô Quản lý chặt chứ không phải "Giữ hài lòng".
+  - Không đặt người vào Blocker khi chưa quan sát thái độ; ghi rõ "chưa xác định" còn hơn gán sai.
+  - Mỗi mức điểm Team Health phải gắn với một **quan sát kiểm được** (`critical = 0` trên 24 ca, C2 = 2,00, chưa tích hợp Zalo OA thật), không dựa cảm giác; và nhóm nên bàn chỗ **lệch** trước khi chọn việc cải thiện.
+
 ### NguyenQuangHuy-2A202603768
 
 - Công việc đã làm và phần bài phụ trách: Khởi tạo và cấu hình repo fork chung, tạo 3 GitHub Issues chia việc; điền `README.md`, `TEAM.md`; phụ trách chính Bài 2 (`report/team/02-pitch-raci.md` gồm Pitch kết luận trước, phản biện và bảng RACI); hoàn thành phần cá nhân (`report/working/02-pitch-ca-nhan.md`, `04-diem-ca-nhan.md`) và rà soát toàn bộ bài trước khi nộp.
