@@ -9,7 +9,7 @@ Trung bình tính trên các phiếu **đã có điểm**. Hiện mới có **1/
 
 | Khía cạnh | Điểm trung bình | Thấp – cao | Ghi chú / bằng chứng |
 | --- | --- | --- | --- |
-| Chất lượng AI | 3,0 *(1 phiếu, chưa chốt)* | 3–3 | `app-v2` đạt 24/24 ca, C2 = 2,00, `critical = 0` trên 24 ca (Day 21). Nhưng bộ đề mới 26 ca so với ≥ 200 ca Zalo thật cần có; Judge cho 2 ở cả 24 ca nên chưa chấm tay lại; lỗi A21 (khách hỏi lịch nhưng reply chỉ hẹn "nhân viên sẽ liên hệ") là rò rỉ rubric đã ghi trong `ngay-21/5-decision.md`. |
+| Chất lượng AI | 3,0 *(1 phiếu, chưa chốt)* | 3–3 | `app-v2` đạt 24/24 ca (100%), `judge_score = 2,00/2,00`, `critical = 0` trên 24 ca Dataset v1.0 (`ngay-21/5-decision.md`). Tuy nhiên bộ đề mới có 26 ca (2 ca mới `A25`, `A26` của v1.1 chưa chạy eval lại), còn xa ngưỡng ≥ 200 ca Zalo thật; cả 24 ca v2 đều được Judge chấm 2/2 nên cần kiểm tay mẫu trên hội thoại thật. |
 | Tiến độ | 4,0 *(1 phiếu, chưa chốt)* | 4–4 | Đúng mốc các buổi: Day 21 chốt quyết định Ship, Day 23 ra lộ trình 3 tầng, Day 25 tạo 3 issue chia việc và xong CP2. |
 | Tinh thần team | 4,0 *(1 phiếu, chưa chốt)* | 4–4 | Cả nhóm cùng đối chiếu số với `ngay-21/5-decision.md` và `ngay-23/2-muc-tu-dong.md`; vẫn còn chỗ chưa nêu (xem chỗ lệch). |
 | Tốc độ ra sản phẩm | 2,0 *(1 phiếu, chưa chốt)* | 2–2 | Chưa có gì chạy trên **Zalo OA thật**, chưa có pilot thật, người dùng chưa chạm tới trợ lý. Từ lúc sửa prompt (`app-v2`) đến lúc khách thật dùng được vẫn còn nhiều bước. |
