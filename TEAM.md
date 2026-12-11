@@ -43,7 +43,8 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 - Điều đã học hoặc cách áp dụng vào dự án:
   - Xếp ma trận theo **quyền và mức quan tâm**, không theo chức danh: Giám đốc vận hành tuy là người duyệt cuối nhưng vì đang mong đợi cụ thể (điều kiện dừng, trần 15 triệu) nên thuộc ô Quản lý chặt chứ không phải "Giữ hài lòng".
   - Không đặt người vào Blocker khi chưa quan sát thái độ; ghi rõ "chưa xác định" còn hơn gán sai.
-  - Mỗi mức điểm Team Health phải gắn với một **quan sát kiểm được** (`critical = 0` trên 24 ca, C2 = 2,00, chưa tích hợp Zalo OA thật), không dựa cảm giác; và nhóm nên bàn chỗ **lệch** trước khi chọn việc cải thiện.
+  - Mỗi mức điểm Team Health phải gắn với một **quan sát kiểm được** (`case_pass` 24/24, `judge_score` 2,00/2,00, `critical = 0` trên bộ 24 ca, chưa tích hợp Zalo OA thật), không dựa cảm giác; và nhóm nên bàn chỗ **lệch** trước khi chọn việc cải thiện.
+  - Kiểm chéo số liệu với repo gốc (`K5-Track1-Day21-2A202603768-NguyenQuangHuy`, `K5-Track1-Day23-2A202603768-NguyenQuangHuy-AI-Product-Roadmap`) trước khi trích vào bài: một số nhớ sai mã ca (A21 là ca `ngoai_pham_vi`, không phải ca hỏi lịch — ca hỏi lịch là A09) nên phải mở lại `2-dataset.csv` và `ket-qua/v2.csv` để đối chiếu.
 
 ### NguyenQuangHuy-2A202603768
 
