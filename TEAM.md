@@ -1,16 +1,18 @@
 # Thông tin nhóm
 
-- Tên nhóm [điền]
-- Trưởng nhóm và tài khoản GitHub [điền]
-- Tên dự án, mô tả ngắn và giai đoạn hiện tại [điền]
-- Link repo chung của nhóm [điền]
+- Tên nhóm: HHH
+- Trưởng nhóm và tài khoản GitHub: Nguyễn Quang Huy (@nguyenquanghuy091204)
+- Tên dự án, mô tả ngắn và giai đoạn hiện tại: AI Trợ lý đặt vé Zalo – Nhà xe Đồng Hành — trợ lý AI phân loại ý định, trích xuất 8 trường đặt vé và soạn nháp câu trả lời cho nhân viên tổng đài duyệt (không tự đặt vé). Giai đoạn hiện tại: đã qua đánh giá offline app-v2, chuẩn bị chạy pilot có kiểm soát Mức 0 → Mức 1.
+Link repo chung của nhóm:
+- Link repo chung của nhóm: https://github.com/nguyenquanghuy091204/K5-L3-Track1-DAY25-HHH-Team-Stakeholder-Management
 
 ## Thành viên
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | [điền] | [điền] | Trưởng nhóm | [điền] |
-| 2 | [điền] | [điền] | [điền] | [điền] |
+| 1 | Nguyễn Quang Huy | 2A202603768 | Trưởng nhóm | Setup repo (`README.md`, `TEAM.md`), phụ trách chính CP2 (`02-pitch-raci.md`), phần cá nhân CP1/CP2/CP4, soát chéo và tổng kết nộp bài |
+| 2 | Đỗ Minh Hiếu | 2A202603402 | Thành viên | Phụ trách chính CP1 (`01-stakeholder.md`), tổng hợp hiện trạng Team Health ở CP4 (`04-team-health-growth.md`), phần cá nhân CP2/CP4 và soát chéo RACI  |
+| 3 | Lê Văn Hoàng | 2A202603357 | Thành viên | Phụ trách chính CP3 (`03-ai-team.md`), hoàn thiện kế hoạch 30 ngày & Growth Plan ở CP4 (`04-team-health-growth.md`), phần cá nhân CP1/CP2 và soát chéo CP1 |
 
 ## Sử dụng AI
 
@@ -18,7 +20,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
-| [điền] | [điền] | [điền] |
+| Antigravity (Gemini) | Đọc đối chiếu yêu cầu `RUBRIC.md`/`RULES.md`, chia 3 GitHub Issues theo `CHECKPOINTS.md`, gợi ý cấu trúc nội dung Pitch và RACI từ dữ liệu Day 21 & Day 23 | Tự đối chiếu từng số liệu với `ngay-21/5-decision.md` và `ngay-23/2-muc-tu-dong.md`, `3-lo-trinh-ba-tang.md`; rà soát quy tắc RACI (đúng 1 A, ≥ 1 R, AI không là A) và kiểm tra giới hạn độ dài bài nộp |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -29,3 +31,9 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 - Công việc đã làm và phần bài phụ trách [điền]
 - Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
 - Điều đã học hoặc cách áp dụng vào dự án [điền]
+
+### NguyenQuangHuy-2A202603768
+
+- Công việc đã làm và phần bài phụ trách: Khởi tạo và cấu hình repo fork chung, tạo 3 GitHub Issues chia việc; điền `README.md`, `TEAM.md`; phụ trách chính Bài 2 (`report/team/02-pitch-raci.md` gồm Pitch kết luận trước, phản biện và bảng RACI); hoàn thành phần cá nhân (`report/working/02-pitch-ca-nhan.md`, `04-diem-ca-nhan.md`) và rà soát toàn bộ bài trước khi nộp.
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `README.md`, `TEAM.md`, `report/team/02-pitch-raci.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md` *(bổ sung link commit sau khi push)*.
+- Điều đã học hoặc cách áp dụng vào dự án: Biết cách cấu trúc pitch "kết luận trước" gắn số liệu đo thật với giả định cần xác minh để xin duyệt pilot an toàn, đồng thời tách rõ trách nhiệm nội bộ (team giữ A ở việc dừng hệ thống) với thẩm quyền bên ngoài (stakeholder giữ A ở quyết định dùng chính thức) trong RACI.
