@@ -22,10 +22,10 @@ R: thực hiện · A: chịu trách nhiệm cuối · C: tham vấn · I: thôn
 
 | Công việc / quyết định | R | A | C | I |
 | --- | --- | --- | --- | --- |
-| Chốt phạm vi pilot, tiêu chí cổng chất lượng và hồ sơ tuân thủ (Điều 9, 11) | Nguyễn Quang Huy, Đỗ Minh Hiếu | Nguyễn Quang Huy (Trưởng nhóm sản phẩm) | Quản lý tổng đài, Phụ trách pháp chế & bảo mật | Giám đốc vận hành / Chủ nhà xe |
-| Mở rộng bộ đề chuẩn (≥ 200 ca Zalo thật), tích hợp Zalo OA gợi ý và bộ lọc từ khóa cấm | Lê Văn Hoàng, Đỗ Minh Hiếu | Nguyễn Quang Huy (Trưởng nhóm sản phẩm) | Nhân viên tổng đài trực ca, Bộ phận IT / Zalo OA, Bộ phận điều xe | Quản lý tổng đài |
-| Theo dõi chỉ số pilot (≥ 500 hội thoại) và tổng hợp báo cáo tuần | Đỗ Minh Hiếu | Nguyễn Quang Huy (Trưởng nhóm sản phẩm) | Quản lý tổng đài, Nhân viên tổng đài trực ca | Giám đốc vận hành / Chủ nhà xe |
-| Tạm dừng hệ thống | Lê Văn Hoàng (Kỹ thuật / AI) | Nguyễn Quang Huy (Trưởng nhóm sản phẩm) | Đỗ Minh Hiếu (Theo dõi chỉ số / QA) | Quản lý tổng đài, Nhân viên tổng đài trực ca, Giám đốc vận hành / Chủ nhà xe |
-| Xin quyết định dùng chính thức | Nguyễn Quang Huy (Trưởng nhóm sản phẩm) | Giám đốc vận hành / Chủ nhà xe *(cần xác nhận)* | Quản lý tổng đài, Phụ trách pháp chế & bảo mật | Lê Văn Hoàng, Đỗ Minh Hiếu |
+| Chốt phạm vi pilot, tiêu chí cổng chất lượng và hồ sơ tuân thủ (Điều 9, 11) | Trưởng nhóm sản phẩm, Phụ trách QA / Đánh giá | Trưởng nhóm sản phẩm | Quản lý tổng đài, Phụ trách pháp chế & bảo mật | Giám đốc vận hành / Chủ nhà xe |
+| Mở rộng bộ đề chuẩn (≥ 200 ca Zalo thật), tích hợp Zalo OA gợi ý và bộ lọc từ khóa cấm | Kỹ sư AI, Phụ trách QA / Đánh giá | Trưởng nhóm sản phẩm | Nhân viên tổng đài trực ca, Bộ phận IT / quản trị Zalo OA, Bộ phận điều xe | Quản lý tổng đài |
+| Theo dõi chỉ số pilot (≥ 500 hội thoại) và tổng hợp báo cáo tuần | Phụ trách QA / Đánh giá | Trưởng nhóm sản phẩm | Quản lý tổng đài, Nhân viên tổng đài trực ca | Giám đốc vận hành / Chủ nhà xe |
+| Tạm dừng hệ thống | Kỹ sư AI | Trưởng nhóm sản phẩm | Phụ trách QA / Đánh giá | Quản lý tổng đài, Nhân viên tổng đài trực ca, Giám đốc vận hành / Chủ nhà xe |
+| Xin quyết định dùng chính thức | Trưởng nhóm sản phẩm | Giám đốc vận hành / Chủ nhà xe *(cần xác nhận)* | Quản lý tổng đài, Phụ trách pháp chế & bảo mật | Kỹ sư AI, Phụ trách QA / Đánh giá |
 
 Pitch cá nhân 3 câu cho stakeholder khác được làm trong buổi: [phiếu nháp](../working/02-pitch-ca-nhan.md).
