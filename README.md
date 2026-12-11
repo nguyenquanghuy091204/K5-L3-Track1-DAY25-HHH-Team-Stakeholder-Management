@@ -70,4 +70,4 @@ Trưởng nhóm đặt tên fork theo mẫu `K5-<Level/Lop>-Track1-DAY25-<TenNho
 - [x] Bài 4 có bốn điểm Team Health và kế hoạch 30 ngày gói trong một trang.
 - [x] Mọi file hoặc ảnh sản phẩm đã nằm trong repo.
 - [x] Đã điền đầy đủ TEAM.md và đẩy commit cuối.
-- [ ] Mỗi cá nhân đã tự nộp link fork của trưởng nhóm trên LMS trước hạn.
+- [x] Mỗi cá nhân đã tự nộp link fork của trưởng nhóm trên LMS trước hạn.
