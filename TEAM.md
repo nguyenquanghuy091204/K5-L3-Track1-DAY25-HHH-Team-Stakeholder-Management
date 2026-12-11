@@ -11,7 +11,7 @@
 | ---: | --- | --- | --- | --- |
 | 1 | Nguyễn Quang Huy | 2A202603768 | Trưởng nhóm | Setup repo (`README.md`, `TEAM.md`), phụ trách chính CP2 (`02-pitch-raci.md`), phần cá nhân CP1/CP2/CP4, soát chéo và tổng kết nộp bài |
 | 2 | Đỗ Minh Hiếu | 2A202603402 | Thành viên | Phụ trách chính CP1 (`01-stakeholder.md`), tổng hợp hiện trạng Team Health ở CP4 (`04-team-health-growth.md`), phần cá nhân CP2/CP4 và soát chéo RACI  |
-| 3 | Lê Văn Hoàng | 2A202603357 | Thành viên | Phụ trách chính CP3 (`03-ai-team.md`), hoàn thiện kế hoạch 30 ngày & Growth Plan ở CP4 (`04-team-health-growth.md`), phần cá nhân CP1/CP2 và soát chéo CP1 |
+| 3 | Lê Văn Hoàng | 2A202603357 | Thành viên | Phụ trách chính CP3 (`03-ai-team.md`), hoàn thiện kế hoạch 30 ngày & Growth Plan ở CP4 (`04-team-health-growth.md`), phần cá nhân CP1/CP2/CP4 và soát chéo CP1 |
 
 ## Sử dụng AI
 
@@ -20,16 +20,11 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
 | Antigravity (Gemini) | Đọc đối chiếu yêu cầu `RUBRIC.md`/`RULES.md`, chia 3 GitHub Issues theo `CHECKPOINTS.md`, gợi ý cấu trúc nội dung Pitch và RACI từ dữ liệu Day 21 & Day 23 | Tự đối chiếu từng số liệu với `ngay-21/5-decision.md` và `ngay-23/2-muc-tu-dong.md`, `3-lo-trinh-ba-tang.md`; rà soát quy tắc RACI (đúng 1 A, ≥ 1 R, AI không là A) và kiểm tra giới hạn độ dài bài nộp |
+| Google Antigravity (Gemini) | Hỗ trợ tổng hợp số liệu từ repo Day 21 & Day 23 của nhóm, phác thảo sơ đồ Mermaid và rà soát tiêu chí CP3 (`03-ai-team.md`), CP4 (`04-team-health-growth.md`) cùng pitch/phiếu cá nhân (`02-pitch-ca-nhan.md`, `04-diem-ca-nhan.md`) | Lê Văn Hoàng tự đối chiếu từng vai trò với bảng RACI (`02-pitch-raci.md`) và ma trận CP1 (`01-stakeholder.md`), tự chấm điểm Team Health cá nhân (`4 · 4 · 3 · 2`), phân biệt rõ số đo offline với giả định cần xác minh trong pilot và tự kiểm mốc ngày 20 ca khó / ngày 30 / 45 / 60 / 90 từ Day 23 |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
 Mỗi thành viên thêm một mục theo mẫu sau.
-
-### HoVaTenKhongDau-MSSV
-
-- Công việc đã làm và phần bài phụ trách [điền]
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
-- Điều đã học hoặc cách áp dụng vào dự án [điền]
 
 ### DoMinhHieu-2A202603402
 
@@ -50,3 +45,13 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 - Công việc đã làm và phần bài phụ trách: Khởi tạo và cấu hình repo fork chung, tạo 3 GitHub Issues chia việc; điền `README.md`, `TEAM.md`; phụ trách chính Bài 2 (`report/team/02-pitch-raci.md` gồm Pitch kết luận trước, phản biện và bảng RACI); hoàn thành phần cá nhân (`report/working/02-pitch-ca-nhan.md`, `04-diem-ca-nhan.md`) và rà soát toàn bộ bài trước khi nộp.
 - Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `README.md`, `TEAM.md`, `report/team/02-pitch-raci.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md` 
 - Điều đã học hoặc cách áp dụng vào dự án: Biết cách cấu trúc pitch "kết luận trước" gắn số liệu đo thật với giả định cần xác minh để xin duyệt pilot an toàn, đồng thời tách rõ trách nhiệm nội bộ (team giữ A ở việc dừng hệ thống) với thẩm quyền bên ngoài (stakeholder giữ A ở quyết định dùng chính thức) trong RACI.
+
+### LeVanHoang-2A202603357
+
+- Công việc đã làm và phần bài phụ trách:
+  - **CP3 · Bài 3 (`report/team/03-ai-team.md`) — phụ trách chính:** Chọn kiến trúc AI team **Tập trung** gắn giai đoạn pilot Mức 0 → Mức 1 (0–3 tháng) và chuẩn bị Mức 2 (3–6 tháng) kèm đủ 3 lập luận (nhu cầu phối hợp, lợi ích, hạn chế cần quản lý); vẽ sơ đồ Mermaid quan hệ giữa 3 vai trò hiện có và các vai trò cần bổ sung; xác định đúng loại team **Stream-aligned** theo Team Topologies cùng đầu ra và phạm vi trách nhiệm; lập bảng thứ tự bổ sung 3 vị trí (1. Kỹ sư tích hợp Zalo OA – thuê ngoài; 2. Cố vấn nghiệp vụ tổng đài & gán nhãn – hợp tác; 3. Kỹ sư Backend API kho ghế – tự tuyển sau cổng ngày 90).
+  - **CP4 · Bài 4 (`report/team/04-team-health-growth.md` & `report/working/04-diem-ca-nhan.md`) — phụ trách hoàn thiện kế hoạch 30 ngày & Growth Plan:** Tự chấm điểm 4 khía cạnh (`4 · 4 · 3 · 2`) kèm dẫn chứng quan sát; cập nhật bảng hiện trạng 2/3 phiếu và phân tích 2 điểm lệch lớn nhất (*Chất lượng AI* `3–4`, *Tinh thần team* `3–4`) cùng điểm yếu nhất (*Tốc độ ra sản phẩm* `2,0`); lập bảng kế hoạch 30 ngày gắn trực tiếp mốc ngày 30/45 Day 23; xác định năng lực cần nâng (AI PM trên trục **Governance**, L1 → hướng tới L2) và vị trí ưu tiên hỗ trợ khớp Bài 3.
+  - **Phần cá nhân CP2 (`report/working/02-pitch-ca-nhan.md`):** Viết pitch 3 câu cho **Quản lý tổng đài** (Champion 2) về thử nghiệm Mức 0, ngưỡng sửa < 15% và phối hợp chốt 20 ca khó + 2 nhân sự gán nhãn ≥ 200 ca thật.
+  - **Soát chéo CP1 (`report/team/01-stakeholder.md`) & đối chiếu toàn bài:** Kiểm tra đồng nhất tên 7 stakeholder, 3 vai trò RACI và số liệu Day 21/Day 23 xuyên suốt 4 bài CP1–CP4.
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `report/team/03-ai-team.md`, `report/team/04-team-health-growth.md` (phần cập nhật hiện trạng 2/3 phiếu & toàn bộ Kế hoạch 30 ngày / Growth Plan), `report/working/02-pitch-ca-nhan.md` (dòng Lê Văn Hoàng), `report/working/04-diem-ca-nhan.md` (dòng Lê Văn Hoàng), `TEAM.md`.
+- Điều đã học hoặc cách áp dụng vào dự án: Hiểu cách thiết kế AI team bám sát **giai đoạn và bài toán kinh tế thực tế** thay vì tuyển dàn trải (thuê ngoài/hợp tác cho nút cổ chai pilot Mức 0–1 trong trần 15 triệu đồng, chỉ tự tuyển Backend khi Mức 1 đạt cổng ngày 90 để lên Mức 2 đạt biên 76%), và biết chuyển độ lệch điểm Team Health giữa góc nhìn kỹ thuật và vận hành thành hành động kiểm chứng được trong 30 ngày.
