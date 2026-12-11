@@ -1,23 +1,53 @@
 # Bài 3 · Thiết kế AI team
 
 > Nộp 1 trang hoặc 1 slide gồm sơ đồ team và bảng thứ tự tuyển.
+> **Phụ trách chính: Lê Văn Hoàng** (CP3). Dự án: **AI Trợ lý đặt vé Zalo – Nhà xe Đồng Hành**.
 
-- **Giai đoạn dự án:** [điền]
-- **Kiến trúc:** [tập trung / nhúng / kết hợp] — **lý do:** [điền]
-- **Loại team theo Team Topologies:** [điền] — **mục tiêu team sở hữu:** [điền]
+- **Giai đoạn dự án:** Đã hoàn tất đánh giá offline `app-v2` (`24/24` ca = 100%, `judge_score = 2,00/2,00`, `critical = 0` tại `ngay-21/5-decision.md`); chuẩn bị **pilot có kiểm soát Mức 0 → Mức 1 (0–3 tháng)** trên 1 ca trực (~1.500 lượt/tháng, trần ngân sách ước tính 15 triệu đồng) và hướng tới **Mức 2 tích hợp API kho ghế thời gian thực (3–6 tháng)** để đạt biên mục tiêu ≥ 60% (ước tính 76% từ Day 23, giả định cần xác minh qua pilot).
+- **Kiến trúc:** **Tập trung** — **lý do:**
+  - *Nhu cầu phối hợp:* Team cần vòng phản hồi ngắn giữa PM, Kỹ sư AI và QA với tổng đài/điều xe để mở rộng bộ đề từ 26 lên ≥ 200 ca Zalo thật, đồng bộ bảng 4 tuyến 8 khung giờ và siết regex chặn từ khóa cấm trước khi lên Mức 1.
+  - *Lợi ích của mô hình:* Phù hợp quy mô gọn (3 thành viên nòng cốt) trong trần ngân sách ước tính 15 triệu đồng; thống nhất một bộ chuẩn đánh giá (`all_fields_ok`, `judge_score`, `critical = 0`), tránh trùng lặp công cụ và chi phí quản lý nhiều nhóm nhỏ.
+  - *Hạn chế nhóm cần quản lý:* Team tập trung dễ tách rời thực tế ca trực tổng đài và chậm đồng bộ khi lịch chạy đổi theo mùa hoặc kết nối kho ghế ở Mức 2; nhóm kiểm soát bằng họp đối chiếu hằng tuần với Quản lý tổng đài/Điều xe và bổ sung vai trò triển khai tại ca trực ngay tháng 1.
+- **Loại team theo Team Topologies:** **Stream-aligned team** — **vì sao phù hợp:** Nhà xe mới triển khai một sản phẩm AI duy nhất phục vụ thẳng luồng đặt vé Zalo, nên cần một đội xuyên suốt đầu–cuối từ xây prompt/eval đến vận hành cùng tổng đài thay vì tách nhóm Platform hay Enabling. **Mục tiêu team sở hữu:**
+  - *Đầu ra:* Vận hành trợ lý an toàn đạt cổng Mức 1 ở ngày 90 (mục tiêu cần đo trong pilot: giảm ≥ 40% thời gian xử lý, phản hồi ≤ 2 phút, AI tự trả lời ≥ 30% tin, tổng đài sửa < 15%, `critical = 0` trên ≥ 500 hội thoại) và sẵn sàng lên Mức 2 (biên ước tính 76%, 586 đ/lượt theo Day 23, xác minh lại bằng số liệu thật).
+  - *Phạm vi trách nhiệm:* Trọn vòng đời sản phẩm gồm bộ đề chuẩn & đánh giá (offline/online), tích hợp Zalo OA & API kho ghế, tuân thủ Luật AI (Điều 9, 11) & ẩn danh log, giám sát dashboard tuần và quyền kích hoạt tạm dừng hệ thống khi `critical ≥ 1`.
 
 ## Sơ đồ và vai trò
 
-[Điền sơ đồ hoặc chèn ảnh. Thể hiện các vai trò hiện có và còn thiếu.]
+```mermaid
+flowchart LR
+    subgraph Core["AI Team · Tập trung · Stream-aligned"]
+        PM["Trưởng nhóm sản phẩm (AI PM)<br/>Hiện có"] --> QA["Phụ trách QA / Đánh giá<br/>Hiện có"]
+        PM --> AI["Kỹ sư AI<br/>Hiện có"]
+        QA <-->|"Chấm chéo ≥ 200 ca thật"| Ops["Cố vấn nghiệp vụ tổng đài<br/>Thiếu hiện tại · Hợp tác"]
+        AI -->|"Tích hợp gợi ý, regex, log"| Int["Kỹ sư tích hợp Zalo OA<br/>Thiếu hiện tại · Thuê ngoài"]
+        BE["Kỹ sư Backend API kho ghế<br/>Cần trong 6 tháng · Tự tuyển"]
+    end
+    subgraph Ext["Stakeholder & Hệ thống phối hợp"]
+        Zalo["IT / quản trị Zalo OA & Ca trực tổng đài<br/>(Mức 0 → Mức 1)"]
+        Dispatch["Bộ phận điều xe<br/>Cập nhật lịch 4 tuyến 8 khung giờ"]
+        Legal["Phụ trách pháp chế & bảo mật<br/>Phối hợp rà Điều 9, 11"]
+    end
+    Int --> Zalo
+    Dispatch -->|"Bảng lịch chuẩn"| Ops
+    PM -.->|"Gửi hồ sơ rà soát"| Legal
+    BE -.->|"Mức 2 (tháng 3–6)"| Zalo
+```
 
-| Vai trò | Hiện tại: có / thiếu | Sau 6 tháng: cần có / còn thiếu | Trách nhiệm |
+| Vai trò | Hiện tại: có / thiếu | Sau 6 tháng: cần có / còn thiếu | Trách nhiệm chính |
 | --- | --- | --- | --- |
-| [điền] | [điền] | [điền] | [điền] |
+| Trưởng nhóm sản phẩm (AI PM) | **Có** (Nguyễn Quang Huy) | **Cần có** (đã có) | Sở hữu phạm vi pilot, cổng ngày 30/60/90, ngân sách ước tính 15 triệu, hồ sơ tuân thủ và giữ `A` ở mọi việc nội bộ trong RACI |
+| Kỹ sư AI (AI Engineer) | **Có** (Lê Văn Hoàng) | **Cần có** (đã có) | Xây và tinh chỉnh prompt `app-v2`, bộ lọc regex chặn từ khóa cấm, tối ưu token và kích hoạt dừng kỹ thuật khi `critical ≥ 1` |
+| Phụ trách QA / Đánh giá | **Có** (Đỗ Minh Hiếu) | **Cần có** (đã có) | Quản trị bộ đề chuẩn (26 → ≥ 200 → ≥ 500 ca), hiệu chuẩn Judge (≥ 85%), đo online eval tuần và phát hiện sớm ca biên/lệch giờ |
+| Kỹ sư tích hợp Zalo OA & Triển khai | **Thiếu** | **Cần có** (bàn giao sang Backend) | Kết nối Zalo OA chế độ gợi ý (không tự gửi), dựng hàng chờ duyệt, ẩn danh SĐT/họ tên trong log và hỗ trợ ca trực |
+| Cố vấn nghiệp vụ tổng đài & Gán nhãn | **Thiếu** | **Cần có** (duy trì bán thời gian) | Chốt 20 ca khó, chấm chéo ≥ 200 ca Zalo thật (khớp ≥ 90%) và phối hợp Điều xe cập nhật bảng 4 tuyến 8 khung giờ |
+| Kỹ sư Backend / Tích hợp API kho ghế | **Chưa bắt buộc ở Mức 0–1** *(chỉ cần từ tháng 3–6)* | **Cần có (còn thiếu · tuyển sau cổng ngày 90)** | Xây API đồng bộ kho ghế thời gian thực để giữ chỗ tạm ở Mức 2, dựng đường lùi về Mức 1 < 15 phút và giám sát ổn định |
+| Phụ trách pháp chế & bảo mật *(phối hợp)* | **Có (ngoài team)** | **Duy trì phối hợp định kỳ** | Rà hồ sơ phân loại rủi ro (Điều 9), kiểm nhãn tương tác AI (Điều 11) và kiểm toán định kỳ ẩn danh dữ liệu khách hàng |
 
 ## Thứ tự bổ sung 3 vị trí
 
-| Thứ tự | Vị trí | Tự tuyển / thuê ngoài / hợp tác | Vì sao cần lúc này |
+| Thứ tự | Vị trí (thời điểm) | Tự tuyển / thuê ngoài / hợp tác | Vì sao cần lúc này |
 | ---: | --- | --- | --- |
-| 1 | [điền] | [điền] | [điền] |
-| 2 | [điền] | [điền] | [điền] |
-| 3 | [điền] | [điền] | [điền] |
+| 1 | **Kỹ sư tích hợp Zalo OA & Triển khai** *(hiện tại · tháng 1–2)* | **Thuê ngoài** *(theo gói ngắn hạn)* | Nút cổ chai số 1 hiện tại (*Tốc độ ra sản phẩm* 2/5) là `app-v2` mới chạy offline, chưa kết nối vào Zalo OA của tổng đài. Thuê ngoài theo gói giúp đưa Mức 0 lên ca trực trong 30 ngày, kịp kiểm chứng thực tế mà không phá trần ngân sách ước tính 15 triệu đồng. |
+| 2 | **Cố vấn nghiệp vụ tổng đài & Gán nhãn** *(hiện tại · tháng 1–2)* | **Hợp tác** *(nội bộ nhà xe · 2 tổng đài viên, ~4 giờ/tuần)* | Để qua cổng ngày 30 và lên Mức 1 ngày 60, nhóm phải mở rộng bộ đề từ 26 lên ≥ 200 ca Zalo thật (2 người chấm khớp ≥ 90%) và cập nhật lịch chuẩn. Hợp tác nhân sự tổng đài/điều xe sẵn có giúp dữ liệu bám sát tin nhắn thật và giảm phản kháng khi dùng thử mà không tốn chi phí tuyển mới. |
+| 3 | **Kỹ sư Backend / Tích hợp API kho ghế** *(trong 6 tháng · sau cổng ngày 90)* | **Tự tuyển** *(khi được duyệt Mức 2)* | Theo ước tính Day 23 (cần xác minh trong pilot), Mức 0–1 chỉ đạt biên 10%–58% (< 60%), chỉ lên Mức 2 kết nối API kho ghế thời gian thực và đảm bảo đường lùi < 15 phút mới đạt biên 76% (586 đ/lượt). Xếp thứ 3 để tránh tốn lương cố định trước cổng ngày 90, và tự tuyển để làm chủ hạ tầng kho ghế lâu dài. |

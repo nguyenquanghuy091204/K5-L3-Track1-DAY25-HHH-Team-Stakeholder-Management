@@ -1,29 +1,28 @@
 # Bài 4 · Team Health & Growth Plan
 
-> Nộp kế hoạch 1 trang. Mỗi người chấm 1–5; nhóm so điểm và bàn chỗ lệch lớn nhất. Dùng [phiếu nháp](../working/04-diem-ca-nhan.md) nếu cần.
-> **Phần hiện trạng do Đỗ Minh Hiếu tổng hợp từ phiếu cá nhân; phần mục tiêu và kế hoạch 30 ngày do Lê Văn Hoàng hoàn thiện.**
+> Nộp kế hoạch 1 trang. Mỗi người chấm 1–5; nhóm so điểm và bàn chỗ lệch lớn nhất. Dùng [phiếu nháp](../working/04-diem-ca-nhan.md).
+> **Tổng hợp hiện trạng: Đỗ Minh Hiếu (cập nhật 2/3 phiếu); Kế hoạch 30 ngày & Growth Plan: Lê Văn Hoàng.**
 
 ## Hiện trạng
 
-Trung bình tính trên các phiếu **đã có điểm**. Hiện mới có **1/3 phiếu có điểm** (Đỗ Minh Hiếu); phiếu của Nguyễn Quang Huy mới có ghi chú, chưa chấm số, và phiếu của Lê Văn Hoàng chưa nộp. Vì vậy trung bình = điểm của một người và **khoảng thấp–cao chưa chốt**.
+Điểm tổng hợp tính trên **2/3 phiếu đã có số** (Đỗ Minh Hiếu, Lê Văn Hoàng); phiếu của Nguyễn Quang Huy đã có ghi chú quan sát và sẽ bổ sung điểm `1–5` khi chốt bản cuối của nhóm.
 
-| Khía cạnh | Điểm trung bình | Thấp – cao | Ghi chú / bằng chứng |
-| --- | --- | --- | --- |
-| Chất lượng AI | 3,0 *(1 phiếu, chưa chốt)* | 3–3 | `app-v2` đạt 24/24 ca (100%), `judge_score = 2,00/2,00`, `critical = 0` trên 24 ca Dataset v1.0 (`ngay-21/5-decision.md`). Tuy nhiên bộ đề mới có 26 ca (2 ca mới `A25`, `A26` của v1.1 chưa chạy eval lại), còn xa ngưỡng ≥ 200 ca Zalo thật; cả 24 ca v2 đều được Judge chấm 2/2 nên cần kiểm tay mẫu trên hội thoại thật. |
-| Tiến độ | 4,0 *(1 phiếu, chưa chốt)* | 4–4 | Đúng mốc các buổi: Day 21 chốt quyết định Ship, Day 23 ra lộ trình 3 tầng, Day 25 tạo 3 issue chia việc và xong CP2. |
-| Tinh thần team | 4,0 *(1 phiếu, chưa chốt)* | 4–4 | Cả nhóm cùng đối chiếu số với `ngay-21/5-decision.md` và `ngay-23/2-muc-tu-dong.md`; vẫn còn chỗ chưa nêu (xem chỗ lệch). |
-| Tốc độ ra sản phẩm | 2,0 *(1 phiếu, chưa chốt)* | 2–2 | Chưa có gì chạy trên **Zalo OA thật**, chưa có pilot thật, người dùng chưa chạm tới trợ lý. Từ lúc sửa prompt (`app-v2`) đến lúc khách thật dùng được vẫn còn nhiều bước. |
+| Khía cạnh | Điểm từng người *(Hiếu · Hoàng · Huy)* | Trung bình | Thấp – cao | Ghi chú / bằng chứng quan sát |
+| --- | --- | ---: | --- | --- |
+| Chất lượng AI | 3 · 4 · *(chưa điền)* | **3,5** | 3–4 | `app-v2` đạt `24/24` (100%), `judge_score = 2,00/2,00`, `critical = 0` trên Dataset v1.0 (`ngay-21/5-decision.md`), nhưng 2 ca mới `A25`, `A26` (v1.1) chưa eval lại và bộ đề 26 ca còn cách xa ngưỡng ≥ 200 ca Zalo thật; cần kiểm tay mẫu trên hội thoại thật. |
+| Tiến độ | 4 · 4 · *(chưa điền)* | **4,0** | 4–4 | Giữ đúng các mốc: Day 21 chốt Ship `app-v2`, Day 23 hoàn thành lộ trình 3 tầng, Day 25 chia 3 issue rõ ràng và triển khai đủ CP1–CP4; còn trễ bước kết nối kỹ thuật cho pilot thật. |
+| Tinh thần team | 4 · 3 · *(chưa điền)* | **3,5** | 3–4 | Nhóm đối chiếu số liệu thẳng thắn theo `ngay-21/5-decision.md` và `ngay-23/2-muc-tu-dong.md`, không né điểm yếu; tuy nhiên nhịp cập nhật giữa các thành viên còn lệch pha (phiếu điểm cá nhân chưa chốt đồng thời). |
+| Tốc độ ra sản phẩm | 2 · 2 · *(chưa điền)* | **2,0** | 2–2 | **Điểm thấp nhất toàn bảng:** chưa kết nối **Zalo OA thật** ở chế độ gợi ý, chưa có hàng chờ duyệt và chưa chạy pilot nên nhân viên tổng đài chưa chạm vào trợ lý dù prompt `app-v2` đã chốt từ Day 21. |
 
-**Chỗ điểm lệch nhiều nhất và điều nhóm rút ra:** hiện **chưa so được lệch** vì chỉ có một phiếu có điểm — khoảng thấp–cao bằng nhau ở cả bốn khía cạnh. Dự kiến khi đủ 3 phiếu, chỗ lệch lớn nhất sẽ rơi vào **tinh thần team** và **chất lượng AI**, vì hai khía cạnh này phụ thuộc góc nhìn: người viết eval thấy 24/24 ca là đã tốt, người đứng ca trực thấy còn hở ở ca khách hỏi lịch thật. Việc cần làm ngay là thu đủ phiếu 3 rồi bàn câu hỏi "ai thấy yếu và vì sao" trước khi chọn việc cải thiện.
+**Chỗ điểm lệch nhiều nhất và điều nhóm rút ra:** Hai khía cạnh lệch lớn nhất (cùng chênh **1 điểm**, khoảng `3–4`) là **Chất lượng AI** và **Tinh thần team**. Ở *Chất lượng AI*, góc nhìn kỹ sư (4đ) đánh giá cao bước nhảy offline `45,8% → 100%`, trong khi góc nhìn QA/vận hành (3đ) thận trọng vì bộ đề 26 ca quá nhỏ và chưa có dữ liệu Zalo thật. Ở *Tinh thần team*, nhóm thẳng thắn khi soát số (4đ) nhưng còn thiếu phiên đồng bộ cố định hằng tuần để mọi người chốt cùng lúc (3đ). Gắn cùng điểm yếu nhất *Tốc độ ra sản phẩm* (`2,0`), nhóm chốt **3 điều cần cải thiện trong 30 ngày**: (1) đưa `app-v2` chạy thử trên Zalo OA gợi ý; (2) mở rộng bộ đề 26 → ≥ 200 ca thật và chạy lại `A25–A26`; (3) chuẩn hóa nhịp đồng bộ tuần kèm hồ sơ tuân thủ Điều 9, 11.
 
 ## Kế hoạch 30 ngày
 
-> Phần này do **Lê Văn Hoàng** hoàn thiện, dựa trên 2–3 điểm cải thiện chốt ở trên.
-
-| 2–3 điều cần cải thiện | Việc thực hiện trong 30 ngày | Người phụ trách | Dấu hiệu hoàn thành |
+| 3 điều cần cải thiện | Việc thực hiện trong 30 ngày | Người phụ trách | Dấu hiệu hoàn thành (trước ngày 30) |
 | --- | --- | --- | --- |
-| [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] |
+| **1. Đẩy tốc độ ra sản phẩm** *(2,0/5)* | Tích hợp `app-v2` vào Zalo OA chế độ gợi ý (không tự gửi), dựng hàng chờ duyệt, cài regex chặn từ khóa cấm (`đã đặt`, `đã giữ chỗ`, `thành công`), gắn nhãn AI (Điều 11) và ẩn danh SĐT/họ tên trong log | Kỹ sư AI *(Lê Văn Hoàng · phối hợp Kỹ sư tích hợp thuê ngoài & IT Zalo OA)* | Bản Mức 0 chạy ổn định trên 1 ca trực thử nội bộ; 100% hội thoại có thông báo tương tác AI; 0 ca lộ SĐT/họ tên trong log; regex chặn 100% từ khóa cấm |
+| **2. Thu hẹp khoảng trống chất lượng AI** *(lệch 3–4)* | Chạy hồi quy lại `A25`, `A26` (v1.1), chốt 20 ca khó cùng Quản lý tổng đài và gán nhãn bổ sung ≥ 174 ca Zalo thật ẩn danh (2 người chấm độc lập) để đạt bộ đề chuẩn phủ đủ 6 nhóm tình huống | Phụ trách QA / Đánh giá *(Đỗ Minh Hiếu · phối hợp Quản lý tổng đài & 2 tổng đài viên)* | Đạt bộ đề chuẩn ≥ 200 ca Zalo thật, độ khớp 2 người chấm ≥ 90%, chạy `app-v2` đạt `all_fields_ok` ≥ 85%, `critical = 0` và hiệu chuẩn Judge ≥ 85% |
+| **3. Đồng bộ nhịp team & hồ sơ tuân thủ** *(lệch 3–4)* | Duy trì họp chốt trở ngại 15 phút cuối mỗi tuần (đủ 3/3 thành viên), chốt đầy đủ điểm Team Health 3/3 và hoàn thiện bản nháp hồ sơ phân loại rủi ro AI (Điều 9) gửi Pháp chế rà soát trước cổng ngày 30 | Trưởng nhóm sản phẩm *(Nguyễn Quang Huy)* | Có đủ 4 biên bản rà soát tuần (rõ người xử lý & hạn), đủ 3/3 phiếu Team Health cập nhật đồng bộ và bản nháp hồ sơ rủi ro Điều 9 đã gửi Pháp chế |
 
-- **Một năng lực cần nâng cho một vai trò:** [điền vai trò, trục Technical / Business / Governance, cấp hiện tại, mục tiêu và việc học]
-- **Một vị trí cần tuyển hoặc hỗ trợ:** [điền và giải thích]
+- **Một năng lực cần nâng cho một vai trò:** **Trưởng nhóm sản phẩm (AI PM)** nâng năng lực trên trục **Governance** (Quản trị & Tuân thủ AI), từ **L1 (AI Literate)** hướng tới **L2 (AI Practitioner)** *(lộ trình thực hành, không mặc định đạt cấp ngay trong 30 ngày)*. *Hoạt động phát triển cụ thể:* tự lập checklist kiểm tuân thủ Luật AI (Điều 9 phân loại rủi ro, Điều 11 minh bạch tương tác AI), quy trình ẩn danh dữ liệu cá nhân (NĐ 356/2025) và phản biện hồ sơ 1 trang cùng Phụ trách pháp chế & bảo mật trước ngày 45 (khắc phục điểm sẵn sàng đánh giá tuân thủ mới ở mức `0,3` từ Day 23).
+- **Một vị trí cần tuyển hoặc hỗ trợ:** **Kỹ sư tích hợp Zalo OA & Triển khai** *(thuê ngoài theo gói ngắn hạn 30–60 ngày — khớp vị trí ưu tiên #1 tại [Bài 3](03-ai-team.md))*. *Lý do:* giải quyết trực tiếp điểm yếu nhất *Tốc độ ra sản phẩm (2,0/5)*, đưa `app-v2` từ đánh giá offline lên chế độ gợi ý chạy thật trên Zalo OA kịp cổng ngày 30 trong trần ngân sách ước tính 15 triệu đồng.
