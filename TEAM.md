@@ -34,5 +34,5 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 ### NguyenQuangHuy-2A202603768
 
 - Công việc đã làm và phần bài phụ trách: Khởi tạo và cấu hình repo fork chung, tạo 3 GitHub Issues chia việc; điền `README.md`, `TEAM.md`; phụ trách chính Bài 2 (`report/team/02-pitch-raci.md` gồm Pitch kết luận trước, phản biện và bảng RACI); hoàn thành phần cá nhân (`report/working/02-pitch-ca-nhan.md`, `04-diem-ca-nhan.md`) và rà soát toàn bộ bài trước khi nộp.
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `README.md`, `TEAM.md`, `report/team/02-pitch-raci.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md` *(bổ sung link commit sau khi push)*.
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `README.md`, `TEAM.md`, `report/team/02-pitch-raci.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md` 
 - Điều đã học hoặc cách áp dụng vào dự án: Biết cách cấu trúc pitch "kết luận trước" gắn số liệu đo thật với giả định cần xác minh để xin duyệt pilot an toàn, đồng thời tách rõ trách nhiệm nội bộ (team giữ A ở việc dừng hệ thống) với thẩm quyền bên ngoài (stakeholder giữ A ở quyết định dùng chính thức) trong RACI.
